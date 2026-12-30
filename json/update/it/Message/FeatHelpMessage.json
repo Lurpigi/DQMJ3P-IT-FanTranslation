@@ -78,7 +78,7 @@
   "FeatHelp071": "Tratto comune nei mostri di taglia normale.\nNon ha effetti aggiuntivi.",
   "FeatHelp072": "Tratto dei mostri grandi.\nI danni inflitti aumentano al diminuire dei PV.",
   "FeatHelp073": "I mostri Giga colpiscono tutti i nemici\ncon attacchi base e alcune abilità.\nAltre abilità infliggono più danni.",
-  "FeatHelp074": "I mostri Ultra colpiscono tutti i nemici\ncon un effetto eco e hanno un limite di\ndanno sempre pari a 9999.",
+  "FeatHelp074": "I mostri Ultra attaccano tutti i nemici.\nAumentano i danni di ogni tipo di attacco\ne portano il limite dei danni a 9999.",
   "FeatHelp075": "Subisce metà dei danni.\nIl consumo di PM aumenta di 1,5x.",
   "FeatHelp076": "Subisce un terzo dei danni.\nIl consumo di PM aumenta di 2x.",
   "FeatHelp077": "Subisce un quarto dei danni.\nIl consumo di PM aumenta di 2,5x.",
