@@ -26,7 +26,7 @@ Link al video Tutorial su [YouTube](https://youtu.be/1YdTg-ZxD-M)
 
 ## 🆕 Novità
 
-### 06/11/26 - DQMJ3P Online
+### DQMJ3P Online
 
 Entrambi i file IPS includono ora il collegamento ai server sostitutivi di [DQMJ3P Online](https://github.com/Lurpigi/DQMJ3P-Online), mantenendo le correzioni della traduzione:
 
@@ -37,15 +37,10 @@ Entrambi i file IPS includono ora il collegamento ai server sostitutivi di [DQMJ
 
 Con questi IPS serve un account Pretendo per il login di sistema, anche per le funzioni diverse dalle battaglie tra amici. I servizi di gioco sono gestiti dai server di DQMJ3P Online. Consulta [DQMJ3P Online: configurazione e limiti](#dqmj3p-online-configurazione-e-limiti) qui sotto.
 
-### 16/10/26 - Fix dalla patch inglese v2.21
+### Fix dalla patch inglese v2.25
 
 Questa versione include una patch migrata dal progetto GitHub di **Akoi89** [DQMJ3P-english-fixed](https://github.com/Akoi89/DQMJ3P-english-fixed), che ringrazio infinitamente per avermi aiutato personalmente a portare la sua modifica anche per questa versione italiana
 
-- la tastiera dei nomi apre direttamente la scheda alfabetica latina;
-- alcuni buffer per nomi di mostri, abilità e azioni sono più grandi;
-- diminuiscono i nomi troncati nei menu, nella Libreria e durante le battaglie;
-- vengono corrette alcune condizioni che potevano causare crash o blocchi.
-- i nomi lunghi di alcuni boss usano forme brevi in battaglia, entro il limite di 11 caratteri;
 
 ## 📌 Premessa
 
